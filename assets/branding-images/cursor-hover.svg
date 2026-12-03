@@ -1,5 +1,44 @@
-<svg id="e1JLTHK2DNV1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 40 40" shape-rendering="geometricPrecision" text-rendering="geometricPrecision" project-id="184a5fe4453e470ca910467d873475ef" export-id="d000becbf7b44446add92da2dd538d73" cached="false"><g id="e1JLTHK2DNV2" transform="translate(4 4.005047)"><path d="M19,3c5.53,2.82,9.12,7.28,13,12-1.98,5.69-5.17,9.43-10,13-3.12,1.18-5.7,1.46-9,1-5.57-2.56-9.17-7.33-13-12C1.56,11.28,5.97,6.75,11.05,3.82C13.91,2.62,15.92,2.63,19,3Z" fill="#e69e3b"/><path d="M16,7.38c4.07.84,5.54,2.3,8,5.62.63,3,.63,3,0,6-2.46,3.32-3.93,4.78-8,5.63-4.07-.85-5.54-2.31-8-5.63-.62-3-.62-3,0-6c2.46-3.32,3.93-4.78,8-5.62Z" transform="matrix(1.171265 0 0 1.217042 -2.740882 -3.576004)" fill="#331910"/><path d="M5,11c1,2,1,2,1,5c.66-.99.048772-1.907394.728772-2.927394.42,2.02-.567727,4.314731,1.476092,6.774884.870516,1.854577,1.470964,1.843579,4.470964,3.843579c3.26.59,6.450989.57147,9.220989-1.33853C23.995749,20.996112,24.921852,18.840741,26,17c.99.99,1.98,1.98,3,3-.9,1.16-1.82,2.3-2.75,3.44-.51.64-1.02,1.27-1.55,1.93-1.95,1.87-3.04,2.31-5.7,2.63-9.930282-.318696-10.621163-3.082282-15-8-1.62-2.62-1.62-2.62-2-5c1.37-2.31,1.37-2.31,3-4Z" transform="translate(0.074363 0.074363)" fill="#fadd54"/><path d="M6,17c-.66-.66-1.32-1.32-2-2c1.79-4.04,3.21-6.64,7-9c.66.33,2.164293-.231521,2.844293.108479-2.940559-.361642-4.968551,3.376641-6.358551,5.336641" fill="#eea821"/></g>
-<script><![CDATA[
-(function(s,i,u,o,c,w,d,t,n,x,e,p,a,b){(a=Array.from(d.querySelectorAll('svg#' + i.root)).filter(n=> !n.svgatorPlayer)[0]||{}).svgatorPlayer={ready:(function(a){b=[];return function(c){return c?(b.push(c),a.svgatorPlayer):b;};})(a),};w[o]=w[o]||{};w[o][s]=w[o][s]||[];w[o][s].push(i);e=d.createElementNS(n,t);e.async=true;e.setAttributeNS(x,'href',[u,s,'.','j','s','?','v','=',c].join(''));e.setAttributeNS(null,'src',[u,s,'.','j','s','?','v','=',c].join(''));p=d.getElementsByTagName(t)[0];p.parentNode.insertBefore(e,p);})('91c80d77',{"root":"e1JLTHK2DNV1","version":"2025-04-07","animations":[{"elements":{"e1JLTHK2DNV2":{"transform":{"data":{"t":{"x":-16,"y":-15.994954}},"keys":{"o":[{"t":0,"v":{"x":20,"y":20.000001,"type":"corner"}},{"t":100,"v":{"x":19,"y":19.000001,"type":"corner"}},{"t":200,"v":{"x":19,"y":20.000001,"type":"corner"}},{"t":300,"v":{"x":21,"y":19.000001,"type":"corner"}},{"t":400,"v":{"x":21,"y":21.000001,"type":"corner"}},{"t":500,"v":{"x":21,"y":19.000001,"type":"corner"}},{"t":600,"v":{"x":20,"y":19.000001,"type":"corner"}}]}}}},"s":"MDNA1Yzk2M2Q3ZBkg5MDhkN2M4FZjg0OGE4OTNJkNTU1MTRiNGRI0NzNkN2Y4NBDhkRjgwN2U4PZjg0OGFHODkVzZDU1NGNONDRczZDg0OGY4MLDhkN2M4Zjg0JOGE4OThlM2QV1NTRiSzQ3M2NQ4MTg0ODc4NDzNkNTU0YzQ3DM2Q3Yzg3OGYR4MDhkODk3Y1QU4ZjgwM2Q1NVVY4MTdjODc4RZTgwNDdJM2QY4ZThiODBZODNA3ZjNkNTU0YD080NzNkODFRFOGI4ZTNkNTUX0Y1Y0YjRiRjXk4UA|"}],"options":"MDLAxMDgyMjk3YATdiNjg3OTdiOMjk0MTI5NzMA3NjY4NmIyOTWg0"},'https://cdn.svgator.com/ply/','__SVGATOR_PLAYER__','2025-04-07',window,document,'script','http://www.w3.org/2000/svg','http://www.w3.org/1999/xlink')
-]]></script>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 32 32">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #eea821;
+      }
+
+      .st1 {
+        fill: #fadd54;
+      }
+
+      .st2 {
+        fill: #e69e3b;
+      }
+
+      .st3 {
+        fill: #331910;
+      }
+
+      .st4 {
+        display: none;
+      }
+    </style>
+  </defs>
+  <g id="e1JLTHK2DNV1" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+    <g id="e1JLTHK2DNV2">
+      <path class="st2" d="M19,3.9c5.5,2.6,9.1,6.8,13,11.2-2,5.3-5.2,8.8-10,12.1-3.1,1.1-5.7,1.4-9,.9C7.4,25.7,3.8,21.3,0,16.9,1.6,11.6,6,7.4,11.1,4.6c2.9-1.1,4.9-1.1,7.9-.8Z"/>
+      <path class="st3" d="M16,6.1c4.4,1,6,2.6,8.7,6.4q.7,3.4,0,6.8c-2.7,3.8-4.3,5.4-8.7,6.4-4.4-1-6-2.6-8.7-6.4q-.7-3.4,0-6.8c2.7-3.8,4.3-5.4,8.7-6.4Z"/>
+      <path class="st1" d="M5.1,11.4q1,1.9,1,4.7c.7-.9,0-1.8.7-2.7.4,1.9-.6,4,1.5,6.3.9,1.7,1.5,1.7,4.5,3.6,3.3.6,6.5.5,9.2-1.2,2.1-1.3,3-3.3,4.1-5l3,2.8c-.9,1.1-1.8,2.1-2.8,3.2-.5.6-1,1.2-1.5,1.8-2,1.7-3,2.2-5.7,2.5-9.9-.3-10.6-2.9-15-7.5q-1.6-2.4-2-4.7,1.4-2.2,3-3.7Z"/>
+      <path class="st0" d="M6,16.9c-.7-.6-1.3-1.2-2-1.9,1.8-3.8,3.2-6.2,7-8.4.7.3,2.2-.2,2.8.1-2.9-.3-5,3.2-6.4,5"/>
+    </g>
+  </g>
+  <g id="Layer_2" class="st4">
+    <g id="e1JLTHK2DNV21" data-name="e1JLTHK2DNV2">
+      <path class="st2" d="M19,2.9c5.5,2.8,9.1,7.3,13,12-2,5.7-5.2,9.4-10,13-3.1,1.2-5.7,1.5-9,1-5.6-2.6-9.2-7.3-13-12C1.6,11.2,6,6.7,11.1,3.7c2.9-1.2,4.9-1.2,7.9-.8Z"/>
+      <path class="st1" d="M5.9,8.5q1,2,1,4.9c.6-1,0-1.9.7-2.9.4,2-.5,4.3,1.4,6.7.8,1.8,1.4,1.8,4.3,3.8,3.1.6,6.2.6,8.9-1.3,2-1.3,2.9-3.5,4-5.3,1,1,1.9,2,2.9,3-.9,1.1-1.8,2.3-2.7,3.4-.5.6-1,1.3-1.5,1.9-1.9,1.8-2.9,2.3-5.5,2.6-9.6-.3-10.2-3-14.5-7.9q-1.6-2.6-1.9-4.9,1.3-2.3,2.9-3.9Z"/>
+      <path class="st1" d="M4.8,10.1q1,2,1,4.9c.6-1,0-1.9.7-2.9.4,2-.5,4.3,1.4,6.7.8,1.8,1.4,1.8,4.3,3.8,3.1.6,6.2.6,8.9-1.3,2-1.3,2.9-3.5,4-5.3,1,1,1.9,2,2.9,3-.9,1.1-1.8,2.3-2.7,3.4-.5.6-1,1.3-1.5,1.9-1.9,1.8-2.9,2.3-5.5,2.6-9.6-.3-10.2-3-14.5-7.9q-1.6-2.6-1.9-4.9,1.3-2.3,2.9-3.9Z"/>
+      <path class="st0" d="M7.2,14.8c-.6-.7-1.3-1.4-1.9-2.1,1.9-4,3.5-6.5,7.3-8.7.6.4,2.2-.1,2.8.2-2.9-.5-5.1,3.2-6.6,5.1"/>
+      <path class="st3" d="M17.5,3.5c4.8.9,6.5,2.5,9.4,6.2q.7,3.3,0,6.6c-2.9,3.6-4.6,5.2-9.4,6.2-4.8-.9-6.5-2.5-9.4-6.2q-.7-3.3,0-6.6c2.9-3.6,4.6-5.2,9.4-6.2Z"/>
+    </g>
+  </g>
 </svg>
