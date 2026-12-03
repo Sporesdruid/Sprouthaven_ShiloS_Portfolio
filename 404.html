@@ -128,10 +128,24 @@
           &copy; <span id="copyright-years">2020-</span>. ₊✩‧₊ Hand crafted by
           Sprout Haven ₊✩‧₊
         </p>
+
         <script>
           document.getElementById("copyright-years").textContent +=
             new Date().getFullYear();
         </script>
+
+        <!-- Animated cursor -->
+        <div class="animated-cursor" id="animatedCursor">
+          <object
+            data="../assets/branding-images/cursor-hover.svg"
+            type="image/svg+xml"
+            width="40"
+            height="40"
+            aria-hidden="true"
+          ></object>
+        </div>
+
+        <script src="js/cursor.js"></script>
       </li>
     </ul>
   </body>
